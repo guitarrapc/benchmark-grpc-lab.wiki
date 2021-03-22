@@ -1,3 +1,10 @@
+Benchmarked on: AWS m5a.2xlarge (8 cores, 32 GB RAM, Amazon Linux 2)
+
+Benchmark duration per suite: 30s
+
+1 CPU server
+
+
 ```
 --------------------------------------------------------------------------------------------------------------------------------
 | name               |   req/s |   avg. latency |        90 % in |        95 % in |        99 % in | avg. cpu |   avg. memory |
