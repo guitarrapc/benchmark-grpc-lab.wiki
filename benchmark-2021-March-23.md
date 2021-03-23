@@ -4,7 +4,7 @@ Benchmark duration per suite: 30s
 
 client concurrency: 50
 
-client connections: 50
+client connections: 20
 
 1 CPU server (1 CPU client)
 
