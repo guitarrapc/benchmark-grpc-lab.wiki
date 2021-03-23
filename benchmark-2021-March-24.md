@@ -8,7 +8,7 @@ Benchmark duration per suite: 30s
 
 client concurrency: 50
 
-client connections: 5
+client connections: 20
 
 ```
 --------------------------------------------------------------------------------------------------------------------------------
@@ -27,7 +27,7 @@ client connections: 5
 
 client concurrency: 50
 
-client connections: 5
+client connections: 20
 
 ```
 --------------------------------------------------------------------------------------------------------------------------------
@@ -46,7 +46,7 @@ client connections: 5
 
 client concurrency: 100
 
-client connections: 5
+client connections: 20
 
 ```
 --------------------------------------------------------------------------------------------------------------------------------
@@ -129,7 +129,7 @@ client connections: 20
 
 client concurrency: 100
 
-client connections: 5
+client connections: 20
 
 1 CPU server (8 CPU client)
 
@@ -163,7 +163,7 @@ client connections: 5
 
 client concurrency: 300
 
-client connections: 5
+client connections: 20
 
 1 CPU server (8 CPU client)
 
@@ -233,7 +233,7 @@ client connections: 20
 
 client concurrency: 500
 
-client connections: 5
+client connections: 20
 
 1 CPU server (8 CPU client)
 
@@ -282,7 +282,7 @@ client connections: 5
 
 client concurrency: 1000
 
-client connections: 5
+client connections: 20
 
 1 CPU server (8 CPU client)
 
@@ -332,7 +332,7 @@ client connections: 5
 
 client concurrency: 3000
 
-client connections: 5
+client connections: 20
 
 1 CPU server (8 CPU client)
 
