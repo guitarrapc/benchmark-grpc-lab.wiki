@@ -1,6 +1,7 @@
 ## Benchmarked on: AWS m5a.4xlarge (16 cores, 32 GB RAM, Amazon Linux 2)
 
 Benchmark duration per suite: 30s
+Benchmark concurrency: 50
 
 1 CPU server (1 CPU client)
 
