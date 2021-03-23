@@ -4,6 +4,8 @@ Benchmark duration per suite: 30s
 
 client concurrency: 50
 
+client connections: 50
+
 1 CPU server (1 CPU client)
 
 
@@ -133,6 +135,50 @@ client concurrency: 50
 | api-dotnet_api     |   37434 |        1.17 ms |        1.54 ms |        1.82 ms |        3.52 ms |   631.7% |     79.64 MiB |
 | grpc-dotnet_grpc_https |   28866 |        1.60 ms |        2.11 ms |        2.77 ms |        6.97 ms |  504.06% |      84.8 MiB |
 | mo-dotnet_grpc_https |   26563 |        1.72 ms |        2.26 ms |        2.93 ms |        7.07 ms |  490.85% |     86.95 MiB |
+--------------------------------------------------------------------------------------------------------------------------------
+```
+
+
+## Benchmarked on: AWS m5a.4xlarge (16 cores, 32 GB RAM, Amazon Linux 2)
+
+Benchmark duration per suite: 30s
+
+client connections: 50
+
+6 CPU server (8 CPU client) 100 Concurrency
+
+```
+--------------------------------------------------------------------------------------------------------------------------------
+| name               |   req/s |   avg. latency |        90 % in |        95 % in |        99 % in | avg. cpu |   avg. memory |
+--------------------------------------------------------------------------------------------------------------------------------
+| grpc-dotnet_grpc   |   50202 |        1.78 ms |        2.33 ms |        3.62 ms |       11.46 ms |   409.6% |     62.94 MiB |
+| mo-dotnet_grpc     |   44940 |        1.99 ms |        2.62 ms |        3.77 ms |       11.59 ms |  415.99% |     71.58 MiB |
+| api-dotnet_api     |   37278 |        2.51 ms |        3.22 ms |        3.97 ms |        8.63 ms |  543.85% |     71.71 MiB |
+| apihttp2-dotnet_api |   37255 |        2.51 ms |        3.24 ms |        3.97 ms |        8.47 ms |  525.92% |     67.47 MiB |
+| grpc-dotnet_grpc_https |   33632 |        2.81 ms |        3.86 ms |        4.76 ms |       10.56 ms |  467.02% |      72.0 MiB |
+| mo-dotnet_grpc_https |   30658 |        3.07 ms |        4.18 ms |        5.18 ms |       11.09 ms |  469.35% |     77.38 MiB |
+--------------------------------------------------------------------------------------------------------------------------------
+```
+
+
+## Benchmarked on: AWS m5a.4xlarge (16 cores, 32 GB RAM, Amazon Linux 2)
+
+Benchmark duration per suite: 30s
+
+client concurrency: 100
+
+6 CPU server (8 CPU client) 5 Connections
+
+```
+--------------------------------------------------------------------------------------------------------------------------------
+| name               |   req/s |   avg. latency |        90 % in |        95 % in |        99 % in | avg. cpu |   avg. memory |
+--------------------------------------------------------------------------------------------------------------------------------
+| grpc-dotnet_grpc   |   50479 |        1.76 ms |        2.83 ms |        4.98 ms |       11.69 ms |  470.05% |     63.56 MiB |
+| mo-dotnet_grpc     |   46751 |        1.92 ms |        2.83 ms |        4.73 ms |       12.07 ms |  456.31% |     70.67 MiB |
+| apihttp2-dotnet_api |   36598 |        2.56 ms |        3.28 ms |        3.98 ms |        9.54 ms |  511.29% |     68.92 MiB |
+| api-dotnet_api     |   36416 |        2.57 ms |        3.32 ms |        4.07 ms |        9.02 ms |  543.11% |     70.76 MiB |
+| grpc-dotnet_grpc_https |   33765 |        2.79 ms |        4.28 ms |        5.48 ms |       10.49 ms |  456.94% |     70.02 MiB |
+| mo-dotnet_grpc_https |   31029 |        3.02 ms |        4.62 ms |        5.92 ms |       11.34 ms |  439.31% |     70.74 MiB |
 --------------------------------------------------------------------------------------------------------------------------------
 ```
 
